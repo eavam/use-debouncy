@@ -915,12 +915,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.5":
-  version: 26.6.5
-  resolution: "@types/node@npm:26.6.5"
+"@types/node@npm:26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10/03780cc68280b566af47c0f673318e665258dbdcc953737a83c11593424d55aecb8b2642a573da33f76cb4dd5457379548388b78ab284cb3b762030e5d58b252
+  checksum: 10/684887f6f6d1fec32605d9707a11614ededc482b270708d7da0aad6ef2a8641d3aad52c060178450373f88d770743cd43f0d43f9d977da6813b020639e800f58
   languageName: node
   linkType: hard
 
@@ -3769,7 +3769,7 @@ __metadata:
   dependencies:
     "@playwright/test": "npm:1.65.1"
     "@release-it/conventional-changelog": "npm:12.0.2"
-    "@types/node": "npm:26.6.5"
+    "@types/node": "npm:26.6.11"
     "@types/react": "npm:19.3.3"
     "@types/react-dom": "npm:19.3.0"
     oxfmt: "npm:0.80.0"
